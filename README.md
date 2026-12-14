@@ -10,6 +10,8 @@ Exercise BS-V1 (Bootstrap + Vue.js, easy level).
 - Image carousel with three slides
 - Menu cards generated with `v-for` from an array, with "New" and "Vegan" badges (`v-if`)
 - Responsive grid: 1 product per row on mobile, 2 on tablet, 3 on desktop and 4 on wide screens
+- Menu split into Drinks, Sweets and Savory with `nav-tabs`
+- Prices formatted in euros with `Intl.NumberFormat`
 - Opening hours table (`table-striped`)
 - Contact section with address and an embedded OpenStreetMap
 
@@ -57,4 +59,4 @@ Data flows down only: `Menu` imports the products and passes each one to `Produc
 - Photos: [Unsplash](https://unsplash.com), used for the carousel and the products.
 - Map: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 - Address, phone number and email are fictional.
-- AI use: the code was generated step by step with Claude Code (Anthropic) and then reviewed and committed by the author.
+- AI use: the code was created with Claude (Anthropic) and then reviewed by the author.
