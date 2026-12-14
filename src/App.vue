@@ -1,12 +1,13 @@
 <script setup>
 import NavBar from './components/NavBar.vue'
+import Carousel from './components/Carousel.vue'
 import AppFooter from './components/AppFooter.vue'
 </script>
 
 <template>
   <NavBar />
-  <main class="container pt-5 mt-5" id="home">
-    <h1>Corner Café</h1>
+  <main>
+    <Carousel />
   </main>
   <AppFooter />
 </template>
