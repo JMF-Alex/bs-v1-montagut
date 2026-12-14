@@ -3,6 +3,7 @@ import NavBar from './components/NavBar.vue'
 import Carousel from './components/Carousel.vue'
 import Menu from './components/Menu.vue'
 import Schedule from './components/Schedule.vue'
+import Contact from './components/Contact.vue'
 import AppFooter from './components/AppFooter.vue'
 </script>
 
@@ -12,6 +13,7 @@ import AppFooter from './components/AppFooter.vue'
     <Carousel />
     <Menu />
     <Schedule />
+    <Contact />
   </main>
   <AppFooter />
 </template>
